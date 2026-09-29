@@ -6,6 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initContactForm();
     initScrollReveal();
     initImages();
+    initProjectFilters();
 });
 
 /* ==========================================
@@ -297,3 +298,41 @@ function initImages() {
         }
     });
 }
+
+/* ==========================================
+   7. Interactive Project Filters
+   ========================================== */
+function initProjectFilters() {
+    const filterBtns = document.querySelectorAll('.filter-pill');
+    const projectCards = document.querySelectorAll('[data-category]');
+
+    if (!filterBtns.length || !projectCards.length) return;
+
+    filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            filterBtns.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            const filterValue = btn.getAttribute('data-filter');
+
+            projectCards.forEach(card => {
+                const category = card.getAttribute('data-category') || '';
+                if (filterValue === 'all' || category.split(' ').includes(filterValue)) {
+                    card.style.display = '';
+                    card.classList.remove('hidden');
+                    card.style.opacity = '0';
+                    card.style.transform = 'translateY(8px)';
+                    requestAnimationFrame(() => {
+                        card.style.transition = 'opacity 0.35s ease, transform 0.35s ease';
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    });
+                } else {
+                    card.style.display = 'none';
+                    card.classList.add('hidden');
+                }
+            });
+        });
+    });
+}
+

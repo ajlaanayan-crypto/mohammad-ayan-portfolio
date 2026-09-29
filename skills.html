@@ -3,13 +3,13 @@
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>Skills &amp; Expertise - Mohammad Ayan</title>
+    <title>Skills &amp; Architecture Expertise - Mohammad Ayan</title>
     
     <!-- CSS Dependencies -->
     <link href="styles.css" rel="stylesheet"/>
     <link href="https://fonts.googleapis.com" rel="preconnect"/>
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
     
     <!-- Immediate Theme Application script to prevent FOUC -->
@@ -69,27 +69,12 @@
                     "spacing": {
                         "margin-desktop": "64px",
                         "gutter": "24px",
-                        "container-max": "1200px",
-                        "section-gap": "160px",
+                        "container-max": "1240px",
+                        "section-gap": "140px",
                         "margin-mobile": "20px"
                     },
                     "fontFamily": {
-                        "display-xl": ["Inter"],
-                        "display-xl-mobile": ["Inter"],
-                        "headline-md": ["Inter"],
-                        "headline-lg": ["Inter"],
-                        "label-sm": ["Inter"],
-                        "body-lg": ["Inter"],
-                        "body-md": ["Inter"]
-                    },
-                    "fontSize": {
-                        "display-xl": ["80px", { "lineHeight": "1.05", "letterSpacing": "-0.02em", "fontWeight": "700" }],
-                        "display-xl-mobile": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.01em", "fontWeight": "700" }],
-                        "headline-md": ["32px", { "lineHeight": "1.25", "letterSpacing": "-0.01em", "fontWeight": "600" }],
-                        "headline-lg": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
-                        "label-sm": ["13px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500" }],
-                        "body-lg": ["20px", { "lineHeight": "1.5", "letterSpacing": "0em", "fontWeight": "400" }],
-                        "body-md": ["17px", { "lineHeight": "1.5", "letterSpacing": "0em", "fontWeight": "400" }]
+                        "sans": ["Inter", "sans-serif"]
                     }
                 }
             }
@@ -99,15 +84,19 @@
     <!-- JS Logic -->
     <script src="main.js" defer></script>
 </head>
-<body class="antialiased selection:bg-primary-container selection:text-on-primary-container organic-bg">
+<body class="antialiased selection:bg-primary selection:text-on-primary organic-bg">
     <!-- TopNavBar: iPad Floating Navigation & Tab Bar -->
     <nav class="ipad-navbar fixed top-6 left-1/2 -translate-x-1/2 w-[calc(100%-32px)] max-w-container-max flex justify-between items-center z-50">
         <!-- Brand Logo -->
-        <a class="font-display-xl text-xl md:text-2xl font-bold tracking-tight text-on-surface dark:text-white px-2 hover:opacity-80 active:scale-95 transition-all" href="index.html">AYAN</a>
+        <a class="text-xl md:text-2xl font-extrabold tracking-tight text-on-surface dark:text-white px-2 hover:opacity-80 active:scale-95 transition-all flex items-center gap-2" href="index.html">
+            <span class="w-8 h-8 rounded-full bg-primary/20 text-primary flex items-center justify-center text-sm font-bold border border-primary/30">A</span>
+            AYAN
+        </a>
         
         <!-- Centered iPad Tab Bar -->
         <div class="tab-bar-ipad hidden md:flex">
             <a class="ipad-tab" href="index.html">Work</a>
+            <a class="ipad-tab" href="index.html#minor-projects">Minor Projects</a>
             <a class="ipad-tab active" href="skills.html">Skills</a>
             <a class="ipad-tab" href="about.html">About</a>
             <a class="ipad-tab" href="contact.html">Contact</a>
@@ -120,8 +109,11 @@
                 <span class="material-symbols-outlined theme-toggle-icon text-[19px]">dark_mode</span>
             </button>
             
-            <!-- Hire Me Pill -->
-            <a class="ipad-hire-btn hidden md:inline-flex" href="contact.html">Hire Me</a>
+            <!-- GitHub Link Pill -->
+            <a class="ipad-hire-btn hidden md:inline-flex items-center gap-1.5" href="https://github.com/ajlaanayan-crypto" target="_blank" rel="noopener">
+                <span class="material-symbols-outlined text-[16px]">code</span>
+                GitHub
+            </a>
             
             <!-- Mobile Menu Toggle Button -->
             <button class="mobile-menu-btn md:hidden ipad-icon-btn" aria-label="Open Navigation Menu">
@@ -135,170 +127,339 @@
         <div class="mobile-menu-panel w-72 h-full bg-white dark:bg-surface-dim/95 backdrop-blur-xl border-l border-white/10 p-6 flex flex-col justify-between transform translate-y-4 scale-95 transition-all duration-300">
             <div>
                 <div class="flex justify-between items-center mb-10">
-                    <span class="font-display-xl text-2xl font-bold tracking-tight text-on-surface dark:text-inverse-on-surface">AYAN</span>
+                    <span class="text-2xl font-bold tracking-tight text-on-surface dark:text-white">AYAN</span>
                     <button class="mobile-menu-close ipad-icon-btn" aria-label="Close Navigation Menu">
                         <span class="material-symbols-outlined text-xl">close</span>
                     </button>
                 </div>
                 <nav class="flex flex-col gap-2">
                     <a class="mobile-menu-link ipad-tab justify-start px-4" href="index.html">Work</a>
+                    <a class="mobile-menu-link ipad-tab justify-start px-4" href="index.html#minor-projects">Minor Projects</a>
                     <a class="mobile-menu-link ipad-tab active justify-start px-4" href="skills.html">Skills</a>
                     <a class="mobile-menu-link ipad-tab justify-start px-4" href="about.html">About</a>
                     <a class="mobile-menu-link ipad-tab justify-start px-4" href="contact.html">Contact</a>
                 </nav>
             </div>
             <div class="flex flex-col gap-3">
-                <button class="theme-toggle-btn w-full py-2.5 rounded-full border border-black/10 dark:border-white/10 bg-black/5 dark:bg-white/10 flex items-center justify-center gap-2 text-on-surface dark:text-white hover:opacity-90 active:scale-98 transition-all">
-                    <span class="material-symbols-outlined theme-toggle-icon text-[19px]">dark_mode</span>
-                    <span class="font-label-sm text-xs font-semibold uppercase tracking-wider">Theme</span>
-                </button>
-                <a class="ipad-hire-btn w-full text-center py-2.5 h-auto text-sm" href="contact.html">Hire Me</a>
+                <a class="w-full py-2.5 rounded-full border border-black/10 dark:border-white/10 bg-black/5 dark:bg-white/10 flex items-center justify-center gap-2 text-on-surface dark:text-white" href="https://github.com/ajlaanayan-crypto" target="_blank" rel="noopener">
+                    <span class="material-symbols-outlined text-[19px]">code</span>
+                    <span class="text-xs font-semibold uppercase tracking-wider">GitHub Profile</span>
+                </a>
+                <a class="ipad-hire-btn w-full text-center py-2.5 h-auto text-sm" href="contact.html">Get in Touch</a>
             </div>
         </div>
     </div>
 
     <!-- Main Content -->
-    <main class="flex-grow pt-[160px] pb-section-gap">
+    <main class="flex-grow pt-44 pb-28">
         <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
             
             <!-- Headline Header -->
-            <section class="max-w-3xl mb-16 md:mb-24 reveal">
-                <span class="font-label-sm text-sm uppercase tracking-[0.25em] text-primary mb-4 font-semibold block">Tech Stack &amp; Sim Systems</span>
-                <h1 class="font-display-xl text-4xl md:text-6xl text-on-surface mb-6 leading-none tracking-tight font-bold">Skills &amp; Expertise.</h1>
-                <p class="font-body-lg text-lg text-on-surface-variant leading-relaxed">
-                    A comprehensive overview of my capabilities spanning full-stack web architectures, hardware microcontroller simulation, OOPs programming languages, and cloud deployment pipelines.
+            <section class="max-w-4xl mb-16 md:mb-20 reveal">
+                <span class="text-xs uppercase tracking-[0.25em] text-primary mb-3 font-bold block flex items-center gap-1.5">
+                    <span class="material-symbols-outlined text-sm">psychology</span>
+                    Technical Competencies &amp; System Architecture
+                </span>
+                <h1 class="text-4xl sm:text-6xl font-extrabold text-on-surface mb-6 leading-tight tracking-tight">Skills &amp; Architecture Matrix.</h1>
+                <p class="text-lg md:text-xl text-on-surface-variant leading-relaxed">
+                    A rigorous overview of capabilities across <strong class="text-on-surface">distributed backend architectures</strong>, <strong class="text-on-surface">multimodal AI &amp; computer vision</strong>, <strong class="text-on-surface">native mobile and desktop applications</strong>, and <strong class="text-on-surface">data science</strong> informed by my BS program at <span class="text-primary font-semibold">IIT Madras</span>.
                 </p>
             </section>
 
-            <!-- Grid Content Sections -->
-            <div class="space-y-16 md:space-y-24">
+            <!-- Technical Pillars Grid -->
+            <div class="space-y-16 md:space-y-20">
                 
-                <!-- Web Development -->
-                <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter border-t border-on-surface-variant/10 pt-12 reveal">
+                <!-- 1. Distributed Systems & Backend Architecture -->
+                <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter border-t border-white/15 pt-12 reveal">
                     <div class="lg:col-span-4">
-                        <div class="flex items-center gap-3 text-primary mb-4">
+                        <div class="flex items-center gap-3 text-secondary mb-3">
+                            <span class="material-symbols-outlined text-3xl">hub</span>
+                            <h2 class="text-2xl font-bold text-on-surface">Distributed Systems &amp; Backend</h2>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed mb-4">
+                            Designing resilient, highly available server architectures capable of handling asynchronous transactions, edge state updates, and real-time streaming.
+                        </p>
+                        <div class="p-4 rounded-2xl bg-secondary/5 border border-secondary/20">
+                            <span class="text-xs font-bold text-secondary uppercase tracking-wider block mb-1">Key Implementations:</span>
+                            <p class="text-xs text-on-surface-variant">Saga Orchestrator, Transactional Outbox, In-Memory Evaluation, SSE Edge Relay (RelayCore).</p>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5 flex items-center justify-between">
+                                Saga Orchestration &amp; Outbox
+                                <span class="text-[11px] font-bold text-secondary px-2 py-0.5 rounded-full bg-secondary/10">Production</span>
+                            </h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Compensating transactions, atomic state progression, row-level locking, and Redis idempotency keys for distributed microservices.</p>
+                            <span class="text-[11px] text-secondary font-semibold uppercase tracking-wider">saga-orchestration-architecture</span>
+                        </div>
+                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5 flex items-center justify-between">
+                                In-Memory SSE Edge Relay
+                                <span class="text-[11px] font-bold text-secondary px-2 py-0.5 rounded-full bg-secondary/10">High Throughput</span>
+                            </h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Ultra-fast in-memory rule engine evaluating targeted feature flags and streaming updates over Server-Sent Events (SSE).</p>
+                            <span class="text-[11px] text-secondary font-semibold uppercase tracking-wider">RelayCore Engine</span>
+                        </div>
+                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5 flex items-center justify-between">
+                                Node.js &amp; Express APIs
+                                <span class="text-[11px] font-bold text-secondary px-2 py-0.5 rounded-full bg-secondary/10">Core Stack</span>
+                            </h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Structured controllers, custom token-based middlewares, rate limiting, and centralized error logging frameworks.</p>
+                            <span class="text-[11px] text-secondary font-semibold uppercase tracking-wider">Enterprise APIs</span>
+                        </div>
+                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5 flex items-center justify-between">
+                                Python FastAPI &amp; Flask
+                                <span class="text-[11px] font-bold text-secondary px-2 py-0.5 rounded-full bg-secondary/10">AI Backends</span>
+                            </h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Asynchronous RESTful APIs with Pydantic validation, agent worker orchestration, and WebSocket streaming.</p>
+                            <span class="text-[11px] text-secondary font-semibold uppercase tracking-wider">Multi-Agent Kanban &amp; Form Bot</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 2. AI, Computer Vision & Data Science -->
+                <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter border-t border-white/15 pt-12 reveal">
+                    <div class="lg:col-span-4">
+                        <div class="flex items-center gap-3 text-emerald-500 mb-3">
+                            <span class="material-symbols-outlined text-3xl">psychology</span>
+                            <h2 class="text-2xl font-bold text-on-surface">AI, Vision &amp; Data Science</h2>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed mb-4">
+                            Trained models for real-time computer vision inference, multimodal GIS satellite query agents, and statistical data pipelines informed by IIT Madras coursework.
+                        </p>
+                        <div class="p-4 rounded-2xl bg-emerald-500/5 border border-emerald-500/20">
+                            <span class="text-xs font-bold text-emerald-500 uppercase tracking-wider block mb-1">Key Implementations:</span>
+                            <p class="text-xs text-on-surface-variant">YOLOv8 Aerial Drone Inference, ISRO SatQuery Multimodal GIS, Gemini AI Finance Screening.</p>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5 flex items-center justify-between">
+                                YOLOv8 &amp; Aerial Computer Vision
+                                <span class="text-[11px] font-bold text-emerald-500 px-2 py-0.5 rounded-full bg-emerald-500/10">Inference</span>
+                            </h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Custom object detection models optimized for high-altitude drone video feeds with OpenCV bounding box stabilization.</p>
+                            <span class="text-[11px] text-emerald-500 font-semibold uppercase tracking-wider">Drone Object Detection</span>
+                        </div>
+                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5 flex items-center justify-between">
+                                Multimodal GIS &amp; GeoTIFF Analysis
+                                <span class="text-[11px] font-bold text-emerald-500 px-2 py-0.5 rounded-full bg-emerald-500/10">SIH 2024</span>
+                            </h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Bi-temporal satellite image change detection comparing Optical (T1) and SAR (T2) remote sensing imagery using PyTorch.</p>
+                            <span class="text-[11px] text-emerald-500 font-semibold uppercase tracking-wider">ISRO SatQuery AI</span>
+                        </div>
+                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5 flex items-center justify-between">
+                                Gemini AI &amp; Agentic Tool Calling
+                                <span class="text-[11px] font-bold text-emerald-500 px-2 py-0.5 rounded-full bg-emerald-500/10">LLM Agents</span>
+                            </h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Structured prompt engineering, tool routing, multimodal synthesis, and conversational analysis over complex financial tickers.</p>
+                            <span class="text-[11px] text-emerald-500 font-semibold uppercase tracking-wider">FinScreen AI &amp; Kanban</span>
+                        </div>
+                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5 flex items-center justify-between">
+                                Data Science &amp; Statistical Modeling
+                                <span class="text-[11px] font-bold text-emerald-500 px-2 py-0.5 rounded-full bg-emerald-500/10">IIT Madras BS</span>
+                            </h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Exploratory data analysis, statistical regression, feature engineering, and hypothesis testing with Pandas, NumPy, and Scikit-learn.</p>
+                            <span class="text-[11px] text-emerald-500 font-semibold uppercase tracking-wider">Data Analytics Labs</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. Modern Full-Stack & Frontend Architecture -->
+                <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter border-t border-white/15 pt-12 reveal">
+                    <div class="lg:col-span-4">
+                        <div class="flex items-center gap-3 text-primary mb-3">
                             <span class="material-symbols-outlined text-3xl">laptop_mac</span>
-                            <h2 class="font-headline-lg text-2xl md:text-3xl font-bold">Full Stack Web</h2>
+                            <h2 class="text-2xl font-bold text-on-surface">Full Stack &amp; Web Systems</h2>
                         </div>
-                        <p class="font-body-md text-on-surface-variant leading-relaxed">
-                            My primary software development focus. I build visual, responsive interfaces and connect them to scalable backends and secure database clusters.
+                        <p class="text-sm text-on-surface-variant leading-relaxed mb-4">
+                            Building fluid, high-performance web applications with Next.js App Router, reactive states, modern CSS design systems, and real-time telemetry.
                         </p>
+                        <div class="p-4 rounded-2xl bg-primary/5 border border-primary/20">
+                            <span class="text-xs font-bold text-primary uppercase tracking-wider block mb-1">Key Implementations:</span>
+                            <p class="text-xs text-on-surface-variant">Spaceborn Dashboard, RetailX POS, The Infinity Classes Web Portal, Mock Test Platform.</p>
+                        </div>
                     </div>
-                    <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-5">
                         <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
-                            <h3 class="font-headline-sm text-lg font-semibold mb-2 text-on-surface">React &amp; Frontend</h3>
-                            <p class="font-body-md text-xs text-on-surface-variant mb-4">Building clean web components with reactive states and pixel-perfect layouts using Tailwind CSS.</p>
-                            <span class="text-xs font-semibold text-primary uppercase tracking-wider">Expertise: High</span>
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5 flex items-center justify-between">
+                                Next.js 16 (App Router)
+                                <span class="text-[11px] font-bold text-primary px-2 py-0.5 rounded-full bg-primary/10">Primary Framework</span>
+                            </h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Server Components, Server Actions, route handlers, dynamic metadata, and performance optimization for sub-second LCP.</p>
+                            <span class="text-[11px] text-primary font-semibold uppercase tracking-wider">Spaceborn &amp; RetailX</span>
                         </div>
                         <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
-                            <h3 class="font-headline-sm text-lg font-semibold mb-2 text-on-surface">Node &amp; Express</h3>
-                            <p class="font-body-md text-xs text-on-surface-variant mb-4">Developing secure REST APIs, server controllers, and custom token-based middlewares.</p>
-                            <span class="text-xs font-semibold text-primary uppercase tracking-wider">Expertise: Intermediate</span>
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5 flex items-center justify-between">
+                                React 19 &amp; TypeScript
+                                <span class="text-[11px] font-bold text-primary px-2 py-0.5 rounded-full bg-primary/10">Type-Safe</span>
+                            </h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Strict typing, custom hooks, reusable atomic UI patterns, context providers, and optimistic state updates.</p>
+                            <span class="text-[11px] text-primary font-semibold uppercase tracking-wider">All Web Applications</span>
                         </div>
                         <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
-                            <h3 class="font-headline-sm text-lg font-semibold mb-2 text-on-surface">MongoDB Databases</h3>
-                            <p class="font-body-md text-xs text-on-surface-variant mb-4">Structuring clean collections, indexes, and aggregation lookup filters with Mongoose models.</p>
-                            <span class="text-xs font-semibold text-primary uppercase tracking-wider">Expertise: Intermediate</span>
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5 flex items-center justify-between">
+                                Tailwind CSS &amp; Glassmorphism
+                                <span class="text-[11px] font-bold text-primary px-2 py-0.5 rounded-full bg-primary/10">Design Systems</span>
+                            </h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Tailwind v4 tokens, responsive layouts, dark/light theme switching, and hardware-accelerated backdrop blur panels.</p>
+                            <span class="text-[11px] text-primary font-semibold uppercase tracking-wider">Aetheric Minimalist UI</span>
                         </div>
                         <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
-                            <h3 class="font-headline-sm text-lg font-semibold mb-2 text-on-surface">Tailwind CSS</h3>
-                            <p class="font-body-md text-xs text-on-surface-variant mb-4">Styling web components using modern utility classes, supporting responsive variables and dark modes.</p>
-                            <span class="text-xs font-semibold text-primary uppercase tracking-wider">Expertise: High</span>
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5 flex items-center justify-between">
+                                WebGL, Three.js &amp; Canvas
+                                <span class="text-[11px] font-bold text-primary px-2 py-0.5 rounded-full bg-primary/10">Interactive 3D</span>
+                            </h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Interactive 3D scenes, particle animations, WebAR framing with DeepAR, and canvas pixel manipulation.</p>
+                            <span class="text-[11px] text-primary font-semibold uppercase tracking-wider">CyberVision AR &amp; 3D Portfolio</span>
                         </div>
                     </div>
                 </section>
 
-                <!-- Robotics & Drone Simulation -->
-                <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter border-t border-on-surface-variant/10 pt-12 reveal">
+                <!-- 4. Native Mobile & macOS Desktop Systems -->
+                <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter border-t border-white/15 pt-12 reveal">
                     <div class="lg:col-span-4">
-                        <div class="flex items-center gap-3 text-primary mb-4">
+                        <div class="flex items-center gap-3 text-primary mb-3">
+                            <span class="material-symbols-outlined text-3xl">phone_iphone</span>
+                            <h2 class="text-2xl font-bold text-on-surface">Native Mobile &amp; Desktop</h2>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed mb-4">
+                            Engineering native applications with hardware-level security, anti-tamper permissions, and platform-native UI standards for macOS and Android.
+                        </p>
+                        <div class="p-4 rounded-2xl bg-primary/5 border border-primary/20">
+                            <span class="text-xs font-bold text-primary uppercase tracking-wider block mb-1">Key Implementations:</span>
+                            <p class="text-xs text-on-surface-variant">Vult Android Security Vault, ShieldBrowser macOS, NovaApp, Infinity Classes React Native.</p>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5 flex items-center justify-between">
+                                Android Kotlin &amp; Compose M3
+                                <span class="text-[11px] font-bold text-primary px-2 py-0.5 rounded-full bg-primary/10">Native Mobile</span>
+                            </h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Modern declarative Android UI using Jetpack Compose, Material 3 theming, Room database, and coroutine concurrency.</p>
+                            <span class="text-[11px] text-primary font-semibold uppercase tracking-wider">Vult &amp; NovaApp</span>
+                        </div>
+                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5 flex items-center justify-between">
+                                Android Security &amp; Device Admin
+                                <span class="text-[11px] font-bold text-primary px-2 py-0.5 rounded-full bg-primary/10">Security API</span>
+                            </h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Device Administrator policy integration, anti-tamper uninstall prevention, runtime permission tracking, and biometric vaults.</p>
+                            <span class="text-[11px] text-primary font-semibold uppercase tracking-wider">Vult Anti-Tamper Core</span>
+                        </div>
+                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5 flex items-center justify-between">
+                                macOS Native (Swift &amp; AppKit)
+                                <span class="text-[11px] font-bold text-primary px-2 py-0.5 rounded-full bg-primary/10">macOS Native</span>
+                            </h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Native macOS development using Swift 6, AppKit window managers, WebKit content blocking, and Swift Package Manager (SPM).</p>
+                            <span class="text-[11px] text-primary font-semibold uppercase tracking-wider">ShieldBrowser &amp; Smooth Wallpaper</span>
+                        </div>
+                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5 flex items-center justify-between">
+                                React Native &amp; Electron
+                                <span class="text-[11px] font-bold text-primary px-2 py-0.5 rounded-full bg-primary/10">Cross-Platform</span>
+                            </h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Cross-platform mobile apps with React Native/Expo and cross-platform desktop native wrapper studios with Electron.</p>
+                            <span class="text-[11px] text-primary font-semibold uppercase tracking-wider">Infinity Mobile &amp; GBA Studio</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 5. Databases, Cloud & DevOps Infrastructure -->
+                <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter border-t border-white/15 pt-12 reveal">
+                    <div class="lg:col-span-4">
+                        <div class="flex items-center gap-3 text-secondary mb-3">
+                            <span class="material-symbols-outlined text-3xl">database</span>
+                            <h2 class="text-2xl font-bold text-on-surface">Databases &amp; Cloud DevOps</h2>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed mb-4">
+                            Relational and document storage solutions configured for data integrity, low-latency queries, and automated deployment lifecycles.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-5">
+                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5">PostgreSQL &amp; Redis</h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">ACID relational schemas, row-level locks, and Redis key-value caching with TTL &amp; idempotency keys.</p>
+                            <span class="text-[11px] text-secondary font-semibold uppercase tracking-wider">Relational &amp; Cache</span>
+                        </div>
+                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5">MongoDB &amp; Firestore</h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Mongoose aggregation pipelines, indexing, Firebase Firestore real-time listeners, and granular security rules.</p>
+                            <span class="text-[11px] text-secondary font-semibold uppercase tracking-wider">NoSQL Clusters</span>
+                        </div>
+                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5">Git, CI/CD &amp; Vercel</h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">GitHub CLI automation, release tagging, automated edge builds on Vercel, and Docker containerization.</p>
+                            <span class="text-[11px] text-secondary font-semibold uppercase tracking-wider">DevOps Pipelines</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 6. Robotics, Embedded Systems & Simulation -->
+                <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter border-t border-white/15 pt-12 reveal">
+                    <div class="lg:col-span-4">
+                        <div class="flex items-center gap-3 text-primary mb-3">
                             <span class="material-symbols-outlined text-3xl">flight_takeoff</span>
-                            <h2 class="font-headline-lg text-2xl md:text-3xl font-bold">Drone &amp; Embedded</h2>
+                            <h2 class="text-2xl font-bold text-on-surface">Robotics &amp; Simulation</h2>
                         </div>
-                        <p class="font-body-md text-on-surface-variant leading-relaxed">
-                            Simulating mechanical components and programming hardware microcontrollers virtually to avoid direct deployment risks.
+                        <p class="text-sm text-on-surface-variant leading-relaxed mb-4">
+                            Simulating mechanical components, physics engines, and programming microcontroller firmware virtually to eliminate real-world deployment risks.
                         </p>
                     </div>
-                    <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-5">
                         <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
-                            <h3 class="font-headline-sm text-lg font-semibold mb-2 text-on-surface">Arduino Programming</h3>
-                            <p class="font-body-md text-xs text-on-surface-variant mb-4">Writing firmware compiled in C++ to access boards pins, read sensor states, and command relays.</p>
-                            <span class="text-xs font-semibold text-primary uppercase tracking-wider">Hands-on Experience</span>
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5">Arduino Firmware (C++)</h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Writing embedded firmware in C++ to command board pinouts, read sensor telemetry, and trigger relays.</p>
+                            <span class="text-[11px] text-primary font-semibold uppercase tracking-wider">Hardware Lab &amp; Drones</span>
                         </div>
                         <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
-                            <h3 class="font-headline-sm text-lg font-semibold mb-2 text-on-surface">Gazebo Simulation</h3>
-                            <p class="font-body-md text-xs text-on-surface-variant mb-4">Constructing 3D physics-based simulation environments to test drone paths and board pins virtually.</p>
-                            <span class="text-xs font-semibold text-primary uppercase tracking-wider">Hands-on Experience</span>
+                            <h3 class="text-lg font-bold text-on-surface mb-1.5">Gazebo 3D Simulation</h3>
+                            <p class="text-xs text-on-surface-variant leading-relaxed mb-3">Physics-based simulation environments for testing autonomous drone waypoint navigation and board pins virtually.</p>
+                            <span class="text-[11px] text-primary font-semibold uppercase tracking-wider">Aerial Drone Research</span>
                         </div>
                     </div>
                 </section>
 
-                <!-- Languages & Analytics -->
-                <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter border-t border-on-surface-variant/10 pt-12 reveal">
-                    <div class="lg:col-span-4">
-                        <div class="flex items-center gap-3 text-primary mb-4">
-                            <span class="material-symbols-outlined text-3xl">terminal</span>
-                            <h2 class="font-headline-lg text-2xl md:text-3xl font-bold">Languages &amp; Data</h2>
-                        </div>
-                        <p class="font-body-md text-on-surface-variant leading-relaxed">
-                            Writing clean, structured software foundations. Influenced heavily by my ongoing BS in Data Science at IIT Madras.
-                        </p>
-                    </div>
-                    <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-6">
-                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
-                            <h3 class="font-headline-sm text-lg font-semibold mb-2 text-on-surface">C++</h3>
-                            <p class="font-body-md text-xs text-on-surface-variant">Embedded programming, basic structures, and optimization.</p>
-                        </div>
-                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
-                            <h3 class="font-headline-sm text-lg font-semibold mb-2 text-on-surface">Java</h3>
-                            <p class="font-body-md text-xs text-on-surface-variant">Object-Oriented Programming (OOP) architectures and variables.</p>
-                        </div>
-                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
-                            <h3 class="font-headline-sm text-lg font-semibold mb-2 text-on-surface">Python</h3>
-                            <p class="font-body-md text-xs text-on-surface-variant">Data analytics modules, charts, and simulation script variables.</p>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Cloud Deployments & Consoles -->
-                <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter border-t border-on-surface-variant/10 pt-12 reveal">
-                    <div class="lg:col-span-4">
-                        <div class="flex items-center gap-3 text-primary mb-4">
-                            <span class="material-symbols-outlined text-3xl">cloud_sync</span>
-                            <h2 class="font-headline-lg text-2xl md:text-3xl font-bold">Cloud Console</h2>
-                        </div>
-                        <p class="font-body-md text-on-surface-variant leading-relaxed">
-                            Managing, deploying, and hosting complete applications from terminal connections to cloud console structures.
-                        </p>
-                    </div>
-                    <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
-                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
-                            <h3 class="font-headline-sm text-lg font-semibold mb-2 text-on-surface">Firebase Console</h3>
-                            <p class="font-body-md text-xs text-on-surface-variant mb-4">Managing Firestore databases, live hosting assets, user Authentication, and cloud trigger pipelines.</p>
-                            <span class="text-xs font-semibold text-primary uppercase tracking-wider">Hands-on Experience</span>
-                        </div>
-                        <div class="glass-panel p-6 rounded-2xl bg-white/20 dark:bg-black/10">
-                            <h3 class="font-headline-sm text-lg font-semibold mb-2 text-on-surface">Google Cloud (GCP)</h3>
-                            <p class="font-body-md text-xs text-on-surface-variant mb-4">Setting up application instances, storage segments, security headers, and domain integrations.</p>
-                            <span class="text-xs font-semibold text-primary uppercase tracking-wider">Hands-on Experience</span>
-                        </div>
-                    </div>
-                </section>
-                
             </div>
+
+            <!-- Bottom CTA -->
+            <section class="mt-24 p-10 rounded-3xl glass-panel text-center max-w-3xl mx-auto border border-white/20 reveal">
+                <span class="text-xs uppercase tracking-[0.25em] text-primary font-bold block mb-2">Ready to Build</span>
+                <h3 class="text-2xl md:text-3xl font-extrabold text-on-surface mb-4">Looking to build high-performance software?</h3>
+                <p class="text-sm text-on-surface-variant mb-6 max-w-xl mx-auto">
+                    Whether you need a distributed backend architecture, a real-time computer vision system, or an elegant web/mobile app, let's connect.
+                </p>
+                <div class="flex flex-wrap items-center justify-center gap-4">
+                    <a class="bg-primary text-on-primary px-8 py-3.5 rounded-full text-xs font-bold tracking-widest uppercase hover:opacity-90 transition-opacity" href="contact.html">
+                        Get in Touch
+                    </a>
+                    <a class="border border-white/20 px-8 py-3.5 rounded-full text-xs font-bold tracking-widest uppercase text-on-surface hover:bg-surface-variant transition-colors" href="index.html#work">
+                        Back to Works
+                    </a>
+                </div>
+            </section>
+
         </div>
     </main>
 
     <!-- Footer -->
     <footer class="w-full border-t border-white/10 bg-surface-container-low/40 dark:bg-surface-container-highest/10 backdrop-blur-lg mt-auto">
         <div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-12 gap-gutter max-w-container-max mx-auto">
-            <p class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-on-surface-variant text-center md:text-left">
-                © 2026 Mohammad Ayan. Designed for clarity.
+            <p class="text-xs uppercase tracking-[0.2em] text-on-surface-variant text-center md:text-left font-medium">
+                © 2026 Mohammad Ayan. Engineered with precision.
             </p>
-            <div class="flex flex-wrap justify-center gap-8 font-label-sm text-label-sm uppercase tracking-[0.2em]">
-                <a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-70 transition-opacity" href="https://github.com/ajlaanayan-crypto" target="_blank" rel="noopener">GitHub</a>
-                <a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-70 transition-opacity" href="https://www.linkedin.com/in/mohammad-ayan-207643340" target="_blank" rel="noopener">LinkedIn</a>
-                <a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-70 transition-opacity" href="mailto:ajlaan.ayan@gmail.com">Email</a>
+            <div class="flex flex-wrap justify-center gap-8 text-xs uppercase tracking-[0.2em] font-semibold">
+                <a class="text-on-surface-variant hover:text-primary transition-colors" href="https://github.com/ajlaanayan-crypto" target="_blank" rel="noopener">GitHub</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors" href="https://www.linkedin.com/in/mohammad-ayan-207643340" target="_blank" rel="noopener">LinkedIn</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors" href="mailto:ajlaan.ayan@gmail.com">Email</a>
             </div>
         </div>
     </footer>

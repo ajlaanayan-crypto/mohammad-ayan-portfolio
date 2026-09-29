@@ -3,13 +3,13 @@
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>Mohammad Ayan | Full Stack Developer, Drone Specialist &amp; IITM Student</title>
+    <title>Mohammad Ayan | Systems Architect, AI &amp; Full Stack Developer | IIT Madras</title>
     
     <!-- CSS Dependencies -->
     <link href="styles.css" rel="stylesheet"/>
     <link href="https://fonts.googleapis.com" rel="preconnect"/>
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
     
     <!-- Immediate Theme Application script to prevent FOUC -->
@@ -69,27 +69,12 @@
                     "spacing": {
                         "margin-desktop": "64px",
                         "gutter": "24px",
-                        "container-max": "1200px",
-                        "section-gap": "160px",
+                        "container-max": "1240px",
+                        "section-gap": "140px",
                         "margin-mobile": "20px"
                     },
                     "fontFamily": {
-                        "display-xl": ["Inter"],
-                        "display-xl-mobile": ["Inter"],
-                        "headline-md": ["Inter"],
-                        "headline-lg": ["Inter"],
-                        "label-sm": ["Inter"],
-                        "body-lg": ["Inter"],
-                        "body-md": ["Inter"]
-                    },
-                    "fontSize": {
-                        "display-xl": ["80px", { "lineHeight": "1.05", "letterSpacing": "-0.02em", "fontWeight": "700" }],
-                        "display-xl-mobile": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.01em", "fontWeight": "700" }],
-                        "headline-md": ["32px", { "lineHeight": "1.25", "letterSpacing": "-0.01em", "fontWeight": "600" }],
-                        "headline-lg": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
-                        "label-sm": ["13px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500" }],
-                        "body-lg": ["20px", { "lineHeight": "1.5", "letterSpacing": "0em", "fontWeight": "400" }],
-                        "body-md": ["17px", { "lineHeight": "1.5", "letterSpacing": "0em", "fontWeight": "400" }]
+                        "sans": ["Inter", "sans-serif"]
                     }
                 }
             }
@@ -99,15 +84,19 @@
     <!-- JS Logic -->
     <script src="main.js" defer></script>
 </head>
-<body class="antialiased selection:bg-primary-container selection:text-on-primary-container organic-bg">
+<body class="antialiased selection:bg-primary selection:text-on-primary organic-bg">
     <!-- TopNavBar: iPad Floating Navigation & Tab Bar -->
     <nav class="ipad-navbar fixed top-6 left-1/2 -translate-x-1/2 w-[calc(100%-32px)] max-w-container-max flex justify-between items-center z-50">
         <!-- Brand Logo -->
-        <a class="font-display-xl text-xl md:text-2xl font-bold tracking-tight text-on-surface dark:text-white px-2 hover:opacity-80 active:scale-95 transition-all" href="index.html">AYAN</a>
+        <a class="text-xl md:text-2xl font-extrabold tracking-tight text-on-surface dark:text-white px-2 hover:opacity-80 active:scale-95 transition-all flex items-center gap-2" href="index.html">
+            <span class="w-8 h-8 rounded-full bg-primary/20 text-primary flex items-center justify-center text-sm font-bold border border-primary/30">A</span>
+            AYAN
+        </a>
         
         <!-- Centered iPad Tab Bar -->
         <div class="tab-bar-ipad hidden md:flex">
             <a class="ipad-tab active" href="index.html">Work</a>
+            <a class="ipad-tab" href="#minor-projects">Minor Projects</a>
             <a class="ipad-tab" href="skills.html">Skills</a>
             <a class="ipad-tab" href="about.html">About</a>
             <a class="ipad-tab" href="contact.html">Contact</a>
@@ -120,8 +109,11 @@
                 <span class="material-symbols-outlined theme-toggle-icon text-[19px]">dark_mode</span>
             </button>
             
-            <!-- Hire Me Pill -->
-            <a class="ipad-hire-btn hidden md:inline-flex" href="contact.html">Hire Me</a>
+            <!-- GitHub Link Pill -->
+            <a class="ipad-hire-btn hidden md:inline-flex items-center gap-1.5" href="https://github.com/ajlaanayan-crypto" target="_blank" rel="noopener">
+                <span class="material-symbols-outlined text-[16px]">code</span>
+                GitHub
+            </a>
             
             <!-- Mobile Menu Toggle Button -->
             <button class="mobile-menu-btn md:hidden ipad-icon-btn" aria-label="Open Navigation Menu">
@@ -135,138 +127,824 @@
         <div class="mobile-menu-panel w-72 h-full bg-white dark:bg-surface-dim/95 backdrop-blur-xl border-l border-white/10 p-6 flex flex-col justify-between transform translate-y-4 scale-95 transition-all duration-300">
             <div>
                 <div class="flex justify-between items-center mb-10">
-                    <span class="font-display-xl text-2xl font-bold tracking-tight text-on-surface dark:text-inverse-on-surface">AYAN</span>
+                    <span class="text-2xl font-bold tracking-tight text-on-surface dark:text-white">AYAN</span>
                     <button class="mobile-menu-close ipad-icon-btn" aria-label="Close Navigation Menu">
                         <span class="material-symbols-outlined text-xl">close</span>
                     </button>
                 </div>
                 <nav class="flex flex-col gap-2">
                     <a class="mobile-menu-link ipad-tab active justify-start px-4" href="index.html">Work</a>
+                    <a class="mobile-menu-link ipad-tab justify-start px-4" href="#minor-projects">Minor Projects</a>
                     <a class="mobile-menu-link ipad-tab justify-start px-4" href="skills.html">Skills</a>
                     <a class="mobile-menu-link ipad-tab justify-start px-4" href="about.html">About</a>
                     <a class="mobile-menu-link ipad-tab justify-start px-4" href="contact.html">Contact</a>
                 </nav>
             </div>
             <div class="flex flex-col gap-3">
-                <button class="theme-toggle-btn w-full py-2.5 rounded-full border border-black/10 dark:border-white/10 bg-black/5 dark:bg-white/10 flex items-center justify-center gap-2 text-on-surface dark:text-white hover:opacity-90 active:scale-98 transition-all">
-                    <span class="material-symbols-outlined theme-toggle-icon text-[19px]">dark_mode</span>
-                    <span class="font-label-sm text-xs font-semibold uppercase tracking-wider">Theme</span>
-                </button>
-                <a class="ipad-hire-btn w-full text-center py-2.5 h-auto text-sm" href="contact.html">Hire Me</a>
+                <a class="w-full py-2.5 rounded-full border border-black/10 dark:border-white/10 bg-black/5 dark:bg-white/10 flex items-center justify-center gap-2 text-on-surface dark:text-white" href="https://github.com/ajlaanayan-crypto" target="_blank" rel="noopener">
+                    <span class="material-symbols-outlined text-[19px]">code</span>
+                    <span class="text-xs font-semibold uppercase tracking-wider">GitHub Profile</span>
+                </a>
+                <a class="ipad-hire-btn w-full text-center py-2.5 h-auto text-sm" href="contact.html">Get in Touch</a>
             </div>
         </div>
     </div>
 
     <!-- Hero Section -->
-    <header class="pt-48 pb-24 md:pb-32 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto flex flex-col items-center text-center animate-fade-in">
-        <span class="font-label-sm text-sm uppercase tracking-[0.25em] text-primary mb-4 font-semibold block">Full Stack &amp; Simulations</span>
-        <h1 class="font-display-xl-mobile text-display-xl-mobile md:font-display-xl md:text-display-xl text-on-surface mb-8 max-w-5xl mx-auto tracking-tighter leading-[1.05]">
+    <header class="pt-44 pb-20 md:pb-28 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto flex flex-col items-center text-center">
+        <!-- Badge Pill -->
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-primary/20 bg-primary/10 text-primary mb-6">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            <span class="text-xs font-bold uppercase tracking-wider">Distributed Systems • AI Vision • Native Apps</span>
+        </div>
+        
+        <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold text-on-surface mb-6 max-w-5xl mx-auto tracking-tight leading-[1.08]">
             Mohammad Ayan.
         </h1>
-        <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-12 leading-relaxed">
-            Crafting scalable MERN web architectures and autonomous drone control simulations. Currently pursuing a BS in Data Science at IIT Madras (2025 Batch).
+        <p class="text-lg md:text-xl text-on-surface-variant max-w-3xl mx-auto mb-10 leading-relaxed font-normal">
+            Software Engineer specializing in <span class="text-on-surface font-semibold">Distributed Microservices</span>, <span class="text-on-surface font-semibold">Autonomous AI Agents</span>, and <span class="text-on-surface font-semibold">High-Performance Native Systems</span>. BS in Data Science from <span class="text-primary font-semibold">IIT Madras</span>.
         </p>
-        <div class="flex flex-col sm:flex-row gap-4">
-            <a class="bg-primary text-on-primary px-8 py-4 rounded-full font-label-sm text-label-sm tracking-widest uppercase hover:opacity-90 transition-opacity flex items-center justify-center gap-2 shadow-lg shadow-primary/10 scale-95 active:scale-90" href="#work">
-                View Work
+        
+        <div class="flex flex-wrap items-center justify-center gap-4">
+            <a class="bg-primary text-on-primary px-8 py-3.5 rounded-full text-xs font-bold tracking-widest uppercase hover:opacity-90 active:scale-95 transition-all flex items-center gap-2 shadow-lg shadow-primary/20" href="#work">
+                Explore Major Works
                 <span class="material-symbols-outlined text-sm">arrow_downward</span>
             </a>
-            <a class="border border-white/20 bg-surface/40 backdrop-blur-xl px-8 py-4 rounded-full font-label-sm text-label-sm tracking-widest uppercase text-on-surface hover:bg-surface-variant transition-colors flex items-center justify-center scale-95 active:scale-90" href="contact.html">
-                Connect
+            <a class="border border-white/20 bg-surface/50 backdrop-blur-xl px-7 py-3.5 rounded-full text-xs font-bold tracking-widest uppercase text-on-surface hover:bg-surface-variant active:scale-95 transition-all flex items-center gap-2" href="#minor-projects">
+                Minor Projects &amp; Tools
+                <span class="material-symbols-outlined text-sm">construction</span>
+            </a>
+            <a class="border border-white/20 bg-surface/50 backdrop-blur-xl px-7 py-3.5 rounded-full text-xs font-bold tracking-widest uppercase text-on-surface hover:bg-surface-variant active:scale-95 transition-all flex items-center gap-2" href="skills.html">
+                Skills Matrix
+                <span class="material-symbols-outlined text-sm">psychology</span>
             </a>
         </div>
     </header>
 
-    <!-- Key Skill Quick Highlights -->
-    <section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto pb-24 reveal">
+    <!-- Key Metric Pillars -->
+    <section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto pb-20 reveal">
         <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
             <div class="glass-panel p-6 rounded-2xl text-center bg-white/20 dark:bg-black/10">
-                <span class="material-symbols-outlined text-3xl text-primary mb-3">school</span>
-                <h3 class="font-headline-sm text-lg text-on-surface font-semibold mb-1">IIT Madras BS</h3>
-                <p class="font-body-md text-xs text-on-surface-variant">Data Science Program</p>
+                <span class="material-symbols-outlined text-3xl text-primary mb-2">deployed_code</span>
+                <h3 class="text-xl md:text-2xl font-extrabold text-on-surface mb-0.5">50+ Repos</h3>
+                <p class="text-xs text-on-surface-variant uppercase tracking-wider font-medium">Production &amp; Research</p>
             </div>
             <div class="glass-panel p-6 rounded-2xl text-center bg-white/20 dark:bg-black/10">
-                <span class="material-symbols-outlined text-3xl text-primary mb-3">flight_takeoff</span>
-                <h3 class="font-headline-sm text-lg text-on-surface font-semibold mb-1">Drone Simulation</h3>
-                <p class="font-body-md text-xs text-on-surface-variant">Intern at Drone Tech Co.</p>
+                <span class="material-symbols-outlined text-3xl text-secondary mb-2">hub</span>
+                <h3 class="text-xl md:text-2xl font-extrabold text-on-surface mb-0.5">Distributed Arch</h3>
+                <p class="text-xs text-on-surface-variant uppercase tracking-wider font-medium">Saga &amp; SSE Edge Engines</p>
             </div>
             <div class="glass-panel p-6 rounded-2xl text-center bg-white/20 dark:bg-black/10">
-                <span class="material-symbols-outlined text-3xl text-primary mb-3">satellite_alt</span>
-                <h3 class="font-headline-sm text-lg text-on-surface font-semibold mb-1">Space &amp; Quantum</h3>
-                <p class="font-body-md text-xs text-on-surface-variant">Drone signalling research</p>
+                <span class="material-symbols-outlined text-3xl text-emerald-500 mb-2">visibility</span>
+                <h3 class="text-xl md:text-2xl font-extrabold text-on-surface mb-0.5">AI &amp; Vision</h3>
+                <p class="text-xs text-on-surface-variant uppercase tracking-wider font-medium">YOLOv8 &amp; GIS Remote Sensing</p>
             </div>
             <div class="glass-panel p-6 rounded-2xl text-center bg-white/20 dark:bg-black/10">
-                <span class="material-symbols-outlined text-3xl text-primary mb-3">workspace_premium</span>
-                <h3 class="font-headline-sm text-lg text-on-surface font-semibold mb-1">Google Certified</h3>
-                <p class="font-body-md text-xs text-on-surface-variant">Coursera credentials</p>
+                <span class="material-symbols-outlined text-3xl text-primary mb-2">school</span>
+                <h3 class="text-xl md:text-2xl font-extrabold text-on-surface mb-0.5">IIT Madras</h3>
+                <p class="text-xs text-on-surface-variant uppercase tracking-wider font-medium">BS in Data Science</p>
             </div>
         </div>
     </section>
 
-    <!-- Featured Work Grid -->
-    <section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto pb-section-gap scroll-mt-24" id="work">
-        <div class="flex flex-col md:flex-row justify-between items-baseline mb-12 reveal">
-            <h2 class="font-headline-md text-3xl md:text-4xl text-on-surface">Selected Work</h2>
-            <p class="font-body-md text-on-surface-variant mt-2 md:mt-0">Click on any project to explore details &amp; stack implementation.</p>
+    <!-- Interactive Filter Tabs -->
+    <section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto mb-10 reveal">
+        <div class="flex items-center justify-between flex-wrap gap-4 pb-4 border-b border-white/10">
+            <div>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-on-surface tracking-tight">Software Engineering Portfolio</h2>
+                <p class="text-sm text-on-surface-variant mt-1">Filter across distributed architectures, vision AI, native apps, and utilities.</p>
+            </div>
+            <div class="flex items-center gap-2 overflow-x-auto pb-2 max-w-full">
+                <button class="filter-pill active" data-filter="all">All Projects</button>
+                <button class="filter-pill" data-filter="systems">Systems &amp; Architecture</button>
+                <button class="filter-pill" data-filter="ai">AI &amp; Vision</button>
+                <button class="filter-pill" data-filter="web">Full Stack Web</button>
+                <button class="filter-pill" data-filter="native">Mobile &amp; macOS</button>
+                <button class="filter-pill" data-filter="minor">Minor &amp; Utilities</button>
+            </div>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
-            <!-- Project 1 -->
-            <a class="group relative block overflow-hidden rounded-3xl border border-white/20 bg-white/5 backdrop-blur-sm transition-all duration-500 hover:-translate-y-2 reveal hover:shadow-2xl hover:shadow-black/5" href="project-apex.html">
-                <div class="aspect-[4/3] w-full bg-surface-variant relative overflow-hidden">
-                    <img class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105" alt="Apex Mock Test Platform" src="images/apex-hero.png"/>
+    </section>
+
+    <!-- SECTION 1: Major & Featured Systems Grid -->
+    <section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto pb-24 scroll-mt-24" id="work">
+        <div class="mb-8 flex items-center justify-between">
+            <span class="text-xs uppercase tracking-[0.2em] font-bold text-primary flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-sm">stars</span>
+                Featured Flagship Systems
+            </span>
+            <span class="text-xs text-on-surface-variant">12 Systems</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+            
+            <!-- Major 1: RelayCore -->
+            <div class="glass-panel p-7 rounded-3xl flex flex-col justify-between minor-card relative overflow-hidden group border border-white/15" data-category="systems web">
+                <div class="absolute -right-12 -top-12 w-32 h-32 bg-primary/10 rounded-full blur-2xl pointer-events-none group-hover:bg-primary/20 transition-all"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="tag-pill">Distributed Engine</span>
+                        <span class="text-xs font-semibold text-primary">In-Memory / SSE</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-on-surface mb-2 group-hover:text-primary transition-colors">RelayCore</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed mb-6">
+                        Distributed Feature Orchestration and Remote Configuration Engine with sub-millisecond in-memory rule evaluation and live SSE edge stream broadcasting.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 mb-6">
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Node.js</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">SSE Streams</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Distributed State</span>
+                    </div>
                 </div>
-                <div class="absolute inset-0 p-8 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end translate-y-8 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300">
-                    <span class="font-label-sm text-xs text-primary uppercase tracking-[0.2em] mb-2">Next.js, Node.js &amp; MongoDB</span>
-                    <h3 class="font-headline-md text-2xl text-white mb-2">Apex Mock Test</h3>
-                    <p class="font-body-md text-sm text-white/80">View Case Study &rarr;</p>
+                <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+                    <a class="text-xs font-bold text-primary uppercase tracking-wider flex items-center gap-1 hover:underline" href="https://github.com/ajlaanayan-crypto/RelayCore" target="_blank" rel="noopener">
+                        View Repository
+                        <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                    </a>
+                    <span class="text-[11px] text-on-surface-variant/70 font-mono">ajlaanayan-crypto/RelayCore</span>
                 </div>
-            </a>
-            <!-- Project 2 -->
-            <a class="group relative block overflow-hidden rounded-3xl border border-white/20 bg-white/5 backdrop-blur-sm transition-all duration-500 hover:-translate-y-2 md:mt-12 reveal hover:shadow-2xl hover:shadow-black/5" href="project-detector.html">
-                <div class="aspect-[4/3] w-full bg-surface-variant relative overflow-hidden">
-                    <img class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105" alt="Drone Object Detection System" src="images/detector-desk.jpg"/>
+            </div>
+
+            <!-- Major 2: Saga Orchestration Architecture -->
+            <div class="glass-panel p-7 rounded-3xl flex flex-col justify-between minor-card relative overflow-hidden group border border-white/15" data-category="systems">
+                <div class="absolute -right-12 -top-12 w-32 h-32 bg-secondary/10 rounded-full blur-2xl pointer-events-none group-hover:bg-secondary/20 transition-all"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="tag-pill">Microservices Architecture</span>
+                        <span class="text-xs font-semibold text-secondary">Saga Pattern</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-on-surface mb-2 group-hover:text-secondary transition-colors">Saga Orchestrator</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed mb-6">
+                        Distributed E-Commerce microservices engine implementing Orchestration Saga, Transactional Outbox pattern, Redis idempotency keys, and row-level locks.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 mb-6">
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Microservices</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Outbox Pattern</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Redis Locks</span>
+                    </div>
                 </div>
-                <div class="absolute inset-0 p-8 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end translate-y-8 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300">
-                    <span class="font-label-sm text-xs text-primary uppercase tracking-[0.2em] mb-2">Python, YOLOv8 &amp; OpenCV</span>
-                    <h3 class="font-headline-md text-2xl text-white mb-2">Drone Object Detection</h3>
-                    <p class="font-body-md text-sm text-white/80">View Case Study &rarr;</p>
+                <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+                    <a class="text-xs font-bold text-secondary uppercase tracking-wider flex items-center gap-1 hover:underline" href="https://github.com/ajlaanayan-crypto/saga-orchestration-architecture" target="_blank" rel="noopener">
+                        View Repository
+                        <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                    </a>
+                    <span class="text-[11px] text-on-surface-variant/70 font-mono">saga-orchestration</span>
                 </div>
-            </a>
-            <!-- Project 3 -->
-            <a class="group relative block overflow-hidden rounded-3xl border border-white/20 bg-white/5 backdrop-blur-sm transition-all duration-500 hover:-translate-y-2 reveal hover:shadow-2xl hover:shadow-black/5" href="project-fintech.html">
-                <div class="aspect-[4/3] w-full bg-surface-variant relative overflow-hidden">
-                    <img class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105" alt="Fintech Trading Analysis" src="images/fintech-hero.png"/>
+            </div>
+
+            <!-- Major 3: ISRO SatQuery AI -->
+            <div class="glass-panel p-7 rounded-3xl flex flex-col justify-between minor-card relative overflow-hidden group border border-white/15" data-category="ai web">
+                <div class="absolute -right-12 -top-12 w-32 h-32 bg-emerald-500/10 rounded-full blur-2xl pointer-events-none group-hover:bg-emerald-500/20 transition-all"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="tag-pill">SIH 2024 Finalist</span>
+                        <span class="text-xs font-semibold text-emerald-500">Multimodal GIS</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-on-surface mb-2 group-hover:text-emerald-500 transition-colors">ISRO SatQuery AI</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed mb-6">
+                        Agentic Vision-Language assistant for bi-temporal Optical + SAR GeoTIFF satellite image change detection with synchronized dual-panel GIS workspace.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 mb-6">
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Next.js 16</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Mapbox GL</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">PyTorch</span>
+                    </div>
                 </div>
-                <div class="absolute inset-0 p-8 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end translate-y-8 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300">
-                    <span class="font-label-sm text-xs text-primary uppercase tracking-[0.2em] mb-2">Next.js, Node.js &amp; Gemini AI</span>
-                    <h3 class="font-headline-md text-2xl text-white mb-2">Fintech Trading Analysis</h3>
-                    <p class="font-body-md text-sm text-white/80">View Case Study &rarr;</p>
+                <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+                    <a class="text-xs font-bold text-emerald-500 uppercase tracking-wider flex items-center gap-1 hover:underline" href="https://github.com/ajlaanayan-crypto/isro-satquery-ai" target="_blank" rel="noopener">
+                        View Repository
+                        <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                    </a>
+                    <span class="text-[11px] text-on-surface-variant/70 font-mono">isro-satquery-ai</span>
                 </div>
-            </a>
-            <!-- Project 4 -->
-            <a class="group relative block overflow-hidden rounded-3xl border border-white/20 bg-white/5 backdrop-blur-sm transition-all duration-500 hover:-translate-y-2 md:mt-12 reveal hover:shadow-2xl hover:shadow-black/5" href="project-watermarker.html">
-                <div class="aspect-[4/3] w-full bg-surface-variant relative overflow-hidden">
-                    <img class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105" alt="PDF Vibe Watermarker" src="images/watermarker-hero.png"/>
+            </div>
+
+            <!-- Major 4: Vult -->
+            <div class="glass-panel p-7 rounded-3xl flex flex-col justify-between minor-card relative overflow-hidden group border border-white/15" data-category="native">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="tag-pill">Android Security</span>
+                        <span class="text-xs font-semibold text-primary">Compose M3</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-on-surface mb-2 group-hover:text-primary transition-colors">Vult Vault</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed mb-6">
+                        High-security Android app blocker and digital vault built with Kotlin, Jetpack Compose (M3), and Device Administrator anti-tamper safeguards.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 mb-6">
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Kotlin</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Jetpack Compose</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Device Admin</span>
+                    </div>
                 </div>
-                <div class="absolute inset-0 p-8 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end translate-y-8 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300">
-                    <span class="font-label-sm text-xs text-primary uppercase tracking-[0.2em] mb-2">Python, Streamlit &amp; PyMuPDF</span>
-                    <h3 class="font-headline-md text-2xl text-white mb-2">PDF Vibe Watermarker</h3>
-                    <p class="font-body-md text-sm text-white/80">View Case Study &rarr;</p>
+                <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+                    <a class="text-xs font-bold text-primary uppercase tracking-wider flex items-center gap-1 hover:underline" href="https://github.com/ajlaanayan-crypto/Vult" target="_blank" rel="noopener">
+                        View Repository
+                        <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                    </a>
+                    <span class="text-[11px] text-on-surface-variant/70 font-mono">Vult</span>
                 </div>
-            </a>
+            </div>
+
+            <!-- Major 5: ShieldBrowser macOS -->
+            <div class="glass-panel p-7 rounded-3xl flex flex-col justify-between minor-card relative overflow-hidden group border border-white/15" data-category="native">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="tag-pill">Native Desktop</span>
+                        <span class="text-xs font-semibold text-primary">Swift / AppKit</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-on-surface mb-2 group-hover:text-primary transition-colors">ShieldBrowser</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed mb-6">
+                        Native macOS high-security web browser with content blocker rules, sandboxed process isolation, and a custom notarized DMG distribution pipeline.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 mb-6">
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Swift 6</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">AppKit</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">WebKit</span>
+                    </div>
+                </div>
+                <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+                    <a class="text-xs font-bold text-primary uppercase tracking-wider flex items-center gap-1 hover:underline" href="https://github.com/ajlaanayan-crypto/shield-browser-macos" target="_blank" rel="noopener">
+                        macOS App Repo
+                        <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                    </a>
+                    <a class="text-xs font-semibold text-on-surface-variant hover:text-primary flex items-center gap-0.5" href="https://github.com/ajlaanayan-crypto/shield-browser" target="_blank" rel="noopener">
+                        Website ↗
+                    </a>
+                </div>
+            </div>
+
+            <!-- Major 6: Spaceborn Dashboard -->
+            <div class="glass-panel p-7 rounded-3xl flex flex-col justify-between minor-card relative overflow-hidden group border border-white/15" data-category="web systems">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="tag-pill">Mission Control</span>
+                        <span class="text-xs font-semibold text-primary">Aerospace Portal</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-on-surface mb-2 group-hover:text-primary transition-colors">Spaceborn Dashboard</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed mb-6">
+                        Aerospace mission control and satellite telemetry monitoring system with live orbital metrics, component health analytics, and incident triage.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 mb-6">
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Next.js 16</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Firebase</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Recharts</span>
+                    </div>
+                </div>
+                <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+                    <a class="text-xs font-bold text-primary uppercase tracking-wider flex items-center gap-1 hover:underline" href="https://github.com/ajlaanayan-crypto/spaceborndashboard" target="_blank" rel="noopener">
+                        View Repository
+                        <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                    </a>
+                    <span class="text-[11px] text-on-surface-variant/70 font-mono">spaceborndashboard</span>
+                </div>
+            </div>
+
+            <!-- Major 7: FinScreen AI -->
+            <div class="glass-panel p-7 rounded-3xl flex flex-col justify-between minor-card relative overflow-hidden group border border-white/15" data-category="ai web">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="tag-pill">AI Finance</span>
+                        <span class="text-xs font-semibold text-primary">Gemini 1.5 Pro</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-on-surface mb-2 group-hover:text-primary transition-colors">FinScreen AI</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed mb-6">
+                        Intelligent equity screener and market analytics portal powered by Gemini AI conversational synthesis, real-time indicators, and ticker fundamentals.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 mb-6">
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Next.js</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Gemini API</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">TypeScript</span>
+                    </div>
+                </div>
+                <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+                    <a class="text-xs font-bold text-primary uppercase tracking-wider flex items-center gap-1 hover:underline" href="https://github.com/ajlaanayan-crypto/FinScreen-AI" target="_blank" rel="noopener">
+                        View Repository
+                        <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                    </a>
+                    <span class="text-[11px] text-on-surface-variant/70 font-mono">FinScreen-AI</span>
+                </div>
+            </div>
+
+            <!-- Major 8: Multi-Agent Kanban -->
+            <div class="glass-panel p-7 rounded-3xl flex flex-col justify-between minor-card relative overflow-hidden group border border-white/15" data-category="ai web systems">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="tag-pill">Forge 2 Hackathon</span>
+                        <span class="text-xs font-semibold text-primary">Agentic Workflows</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-on-surface mb-2 group-hover:text-primary transition-colors">Multi-Agent Kanban</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed mb-6">
+                        Autonomous multi-agent task execution and planning board that deconstructs complex goals into scheduled subtasks with AI agent coordination.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 mb-6">
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">FastAPI</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">React</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">AI Agents</span>
+                    </div>
+                </div>
+                <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+                    <a class="text-xs font-bold text-primary uppercase tracking-wider flex items-center gap-1 hover:underline" href="https://github.com/ajlaanayan-crypto/multi-agent-kanban-system" target="_blank" rel="noopener">
+                        View Repository
+                        <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                    </a>
+                    <span class="text-[11px] text-on-surface-variant/70 font-mono">kanban-system</span>
+                </div>
+            </div>
+
+            <!-- Major 9: RetailX POS -->
+            <div class="glass-panel p-7 rounded-3xl flex flex-col justify-between minor-card relative overflow-hidden group border border-white/15" data-category="web">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="tag-pill">Retail Tech</span>
+                        <span class="text-xs font-semibold text-primary">Point of Sale</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-on-surface mb-2 group-hover:text-primary transition-colors">RetailX POS</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed mb-6">
+                        Modern enterprise point-of-sale and barcode inventory platform engineered with Next.js, rapid item lookup, and PDF invoice generation.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 mb-6">
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Next.js</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">TypeScript</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Tailwind</span>
+                    </div>
+                </div>
+                <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+                    <a class="text-xs font-bold text-primary uppercase tracking-wider flex items-center gap-1 hover:underline" href="https://github.com/ajlaanayan-crypto/retailx-pos" target="_blank" rel="noopener">
+                        View Repository
+                        <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                    </a>
+                    <span class="text-[11px] text-on-surface-variant/70 font-mono">retailx-pos</span>
+                </div>
+            </div>
+
+            <!-- Major 10: The Infinity Classes -->
+            <div class="glass-panel p-7 rounded-3xl flex flex-col justify-between minor-card relative overflow-hidden group border border-white/15" data-category="web native">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="tag-pill">EdTech Ecosystem</span>
+                        <span class="text-xs font-semibold text-primary">Web &amp; Mobile</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-on-surface mb-2 group-hover:text-primary transition-colors">The Infinity Classes</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed mb-6">
+                        Complete coaching management portal and mobile application ecosystem with Firestore database, fee tracking, role-based access, and study materials.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 mb-6">
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Next.js</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">React Native</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Firestore</span>
+                    </div>
+                </div>
+                <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+                    <a class="text-xs font-bold text-primary uppercase tracking-wider flex items-center gap-1 hover:underline" href="https://github.com/ajlaanayan-crypto/the-infinity-classes" target="_blank" rel="noopener">
+                        Web Portal Repo
+                        <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                    </a>
+                    <a class="text-xs font-semibold text-on-surface-variant hover:text-primary flex items-center gap-0.5" href="https://github.com/ajlaanayan-crypto/the-infinity-classes-mobile" target="_blank" rel="noopener">
+                        Mobile App ↗
+                    </a>
+                </div>
+            </div>
+
+            <!-- Major 11: Mock Test Platform (Apex) -->
+            <div class="glass-panel p-7 rounded-3xl flex flex-col justify-between minor-card relative overflow-hidden group border border-white/15" data-category="web">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="tag-pill">Online Exam Platform</span>
+                        <span class="text-xs font-semibold text-primary">Full-Stack MERN</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-on-surface mb-2 group-hover:text-primary transition-colors">Apex Mock Test</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed mb-6">
+                        Full-stack JEE/NEET online testing platform with timed question navigation, automated grading, analytics breakdown, and JWT authentication.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 mb-6">
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Next.js</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Express.js</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">MongoDB</span>
+                    </div>
+                </div>
+                <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+                    <a class="text-xs font-bold text-primary uppercase tracking-wider flex items-center gap-1 hover:underline" href="https://github.com/ajlaanayan-crypto/mock-test-platform" target="_blank" rel="noopener">
+                        View Repository
+                        <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                    </a>
+                    <a class="text-xs font-semibold text-on-surface-variant hover:text-primary flex items-center gap-0.5" href="project-apex.html">
+                        Case Study ↗
+                    </a>
+                </div>
+            </div>
+
+            <!-- Major 12: Drone Object Detection -->
+            <div class="glass-panel p-7 rounded-3xl flex flex-col justify-between minor-card relative overflow-hidden group border border-white/15" data-category="ai">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="tag-pill">Aerial AI &amp; Vision</span>
+                        <span class="text-xs font-semibold text-primary">YOLOv8 &amp; OpenCV</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-on-surface mb-2 group-hover:text-primary transition-colors">Drone Detection AI</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed mb-6">
+                        Computer vision detection model trained on drone telemetry and high-altitude video feeds for rapid multi-class obstacle and entity classification.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 mb-6">
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">Python</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">YOLOv8</span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-on-surface">PyTorch</span>
+                    </div>
+                </div>
+                <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+                    <a class="text-xs font-bold text-primary uppercase tracking-wider flex items-center gap-1 hover:underline" href="https://github.com/ajlaanayan-crypto/drone-object-detection" target="_blank" rel="noopener">
+                        View Repository
+                        <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                    </a>
+                    <a class="text-xs font-semibold text-on-surface-variant hover:text-primary flex items-center gap-0.5" href="project-detector.html">
+                        Case Study ↗
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 2: Dedicated Minor Projects, Utilities & Tools Grid -->
+    <section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto pb-28 scroll-mt-24 border-t border-white/10 pt-16" id="minor-projects">
+        <div class="flex flex-col md:flex-row justify-between items-baseline mb-10 reveal">
+            <div>
+                <span class="text-xs uppercase tracking-[0.25em] font-bold text-primary flex items-center gap-1.5 mb-2">
+                    <span class="material-symbols-outlined text-sm">construction</span>
+                    Minor Projects &amp; Developer Tools
+                </span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-on-surface tracking-tight">Focused Utilities &amp; Prototypes.</h2>
+            </div>
+            <p class="text-sm text-on-surface-variant max-w-md mt-2 md:mt-0">
+                Lightweight developer utilities, Chrome extensions, practice algorithms, and interactive UI prototypes built with clean architectures.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+
+            <!-- Minor 1: PDF Vibe Watermarker -->
+            <div class="glass-panel p-5 rounded-2xl flex flex-col justify-between minor-card border border-white/10" data-category="minor">
+                <div>
+                    <div class="flex items-center gap-2 text-primary mb-3">
+                        <span class="material-symbols-outlined text-2xl">picture_as_pdf</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Utility</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-on-surface mb-1.5">PDF Vibe Watermarker</h4>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-4">
+                        Batch PDF watermarking engine with custom opacity, rotation angles, positioning, and preview canvas.
+                    </p>
+                    <div class="flex flex-wrap gap-1 mb-4">
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Python</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Streamlit</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">PyMuPDF</span>
+                    </div>
+                </div>
+                <a class="text-xs font-semibold text-primary hover:underline flex items-center gap-1 pt-3 border-t border-white/10" href="https://github.com/ajlaanayan-crypto/pdf-vibe-watermarker" target="_blank" rel="noopener">
+                    Repository <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                </a>
+            </div>
+
+            <!-- Minor 2: Universal Virtual Cam -->
+            <div class="glass-panel p-5 rounded-2xl flex flex-col justify-between minor-card border border-white/10" data-category="minor">
+                <div>
+                    <div class="flex items-center gap-2 text-primary mb-3">
+                        <span class="material-symbols-outlined text-2xl">videocam</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Chrome Extension</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-on-surface mb-1.5">Universal Virtual Cam</h4>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-4">
+                        WebRTC video injection Chrome extension allowing custom video and canvas rendering into video streams.
+                    </p>
+                    <div class="flex flex-wrap gap-1 mb-4">
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">WebRTC</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Manifest V3</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Canvas</span>
+                    </div>
+                </div>
+                <a class="text-xs font-semibold text-primary hover:underline flex items-center gap-1 pt-3 border-t border-white/10" href="https://github.com/ajlaanayan-crypto/universal-virtual-cam" target="_blank" rel="noopener">
+                    Repository <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                </a>
+            </div>
+
+            <!-- Minor 3: Google Forms Bot -->
+            <div class="glass-panel p-5 rounded-2xl flex flex-col justify-between minor-card border border-white/10" data-category="minor">
+                <div>
+                    <div class="flex items-center gap-2 text-primary mb-3">
+                        <span class="material-symbols-outlined text-2xl">smart_toy</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Automation</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-on-surface mb-1.5">Google Forms Bot</h4>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-4">
+                        Automated multi-threaded form response tool and stress-tester equipped with a Python Flask dashboard.
+                    </p>
+                    <div class="flex flex-wrap gap-1 mb-4">
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Python</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Flask</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Requests</span>
+                    </div>
+                </div>
+                <a class="text-xs font-semibold text-primary hover:underline flex items-center gap-1 pt-3 border-t border-white/10" href="https://github.com/ajlaanayan-crypto/google-forms-bot" target="_blank" rel="noopener">
+                    Repository <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                </a>
+            </div>
+
+            <!-- Minor 4: Smooth Wallpaper macOS -->
+            <div class="glass-panel p-5 rounded-2xl flex flex-col justify-between minor-card border border-white/10" data-category="minor native">
+                <div>
+                    <div class="flex items-center gap-2 text-primary mb-3">
+                        <span class="material-symbols-outlined text-2xl">wallpaper</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">macOS Native</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-on-surface mb-1.5">Smooth Wallpaper</h4>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-4">
+                        Dynamic smooth screensaver and animated wallpaper engine running natively on Apple macOS.
+                    </p>
+                    <div class="flex flex-wrap gap-1 mb-4">
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Swift</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">AppKit</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">ScreenSaver</span>
+                    </div>
+                </div>
+                <a class="text-xs font-semibold text-primary hover:underline flex items-center gap-1 pt-3 border-t border-white/10" href="https://github.com/ajlaanayan-crypto/smooth-wallpaper" target="_blank" rel="noopener">
+                    Repository <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                </a>
+            </div>
+
+            <!-- Minor 5: CyberVision AR -->
+            <div class="glass-panel p-5 rounded-2xl flex flex-col justify-between minor-card border border-white/10" data-category="minor ai">
+                <div>
+                    <div class="flex items-center gap-2 text-primary mb-3">
+                        <span class="material-symbols-outlined text-2xl">view_in_ar</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">WebAR</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-on-surface mb-1.5">CyberVision AR</h4>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-4">
+                        WebAR facial framing and 3D augmented reality interactive experience powered by DeepAR and Three.js.
+                    </p>
+                    <div class="flex flex-wrap gap-1 mb-4">
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">DeepAR</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">WebAR</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Three.js</span>
+                    </div>
+                </div>
+                <a class="text-xs font-semibold text-primary hover:underline flex items-center gap-1 pt-3 border-t border-white/10" href="https://github.com/ajlaanayan-crypto/webar-framing-deepar" target="_blank" rel="noopener">
+                    Repository <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                </a>
+            </div>
+
+            <!-- Minor 6: GBA Pro Studio -->
+            <div class="glass-panel p-5 rounded-2xl flex flex-col justify-between minor-card border border-white/10" data-category="minor native">
+                <div>
+                    <div class="flex items-center gap-2 text-primary mb-3">
+                        <span class="material-symbols-outlined text-2xl">sports_esports</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Desktop App</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-on-surface mb-1.5">GBA Pro Studio</h4>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-4">
+                        Cross-platform desktop Game Boy Advance emulator studio built with Electron, EmulatorJS, and ROM manager.
+                    </p>
+                    <div class="flex flex-wrap gap-1 mb-4">
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Electron</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">EmulatorJS</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Node.js</span>
+                    </div>
+                </div>
+                <a class="text-xs font-semibold text-primary hover:underline flex items-center gap-1 pt-3 border-t border-white/10" href="https://github.com/ajlaanayan-crypto/gba-pro-studio" target="_blank" rel="noopener">
+                    Repository <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                </a>
+            </div>
+
+            <!-- Minor 7: RailTrack India -->
+            <div class="glass-panel p-5 rounded-2xl flex flex-col justify-between minor-card border border-white/10" data-category="minor web">
+                <div>
+                    <div class="flex items-center gap-2 text-primary mb-3">
+                        <span class="material-symbols-outlined text-2xl">train</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Transit Web</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-on-surface mb-1.5">RailTrack India</h4>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-4">
+                        Live Indian Railways tracking portal showing real-time station timetables, platform updates, and PNR verification.
+                    </p>
+                    <div class="flex flex-wrap gap-1 mb-4">
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Next.js</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Tailwind</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Transit APIs</span>
+                    </div>
+                </div>
+                <a class="text-xs font-semibold text-primary hover:underline flex items-center gap-1 pt-3 border-t border-white/10" href="https://github.com/ajlaanayan-crypto/railtrack-india" target="_blank" rel="noopener">
+                    Repository <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                </a>
+            </div>
+
+            <!-- Minor 8: Gokuldham Society Manager -->
+            <div class="glass-panel p-5 rounded-2xl flex flex-col justify-between minor-card border border-white/10" data-category="minor web">
+                <div>
+                    <div class="flex items-center gap-2 text-primary mb-3">
+                        <span class="material-symbols-outlined text-2xl">apartment</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Neomorphic Web</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-on-surface mb-1.5">Gokuldham Hub</h4>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-4">
+                        Residential society administration, visitor log gating, and billing manager with neomorphic UI styling.
+                    </p>
+                    <div class="flex flex-wrap gap-1 mb-4">
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">React</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Vite</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Neomorphism</span>
+                    </div>
+                </div>
+                <a class="text-xs font-semibold text-primary hover:underline flex items-center gap-1 pt-3 border-t border-white/10" href="https://github.com/ajlaanayan-crypto/gokuldham-society-manager" target="_blank" rel="noopener">
+                    Repository <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                </a>
+            </div>
+
+            <!-- Minor 9: Digital Wonderland -->
+            <div class="glass-panel p-5 rounded-2xl flex flex-col justify-between minor-card border border-white/10" data-category="minor web">
+                <div>
+                    <div class="flex items-center gap-2 text-primary mb-3">
+                        <span class="material-symbols-outlined text-2xl">auto_awesome</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Creative Canvas</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-on-surface mb-1.5">Digital Wonderland</h4>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-4">
+                        Interactive narrative wonderland application with canvas particle physics, soundscapes, and micro-animations.
+                    </p>
+                    <div class="flex flex-wrap gap-1 mb-4">
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">HTML5</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Canvas API</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">ES6 JS</span>
+                    </div>
+                </div>
+                <a class="text-xs font-semibold text-primary hover:underline flex items-center gap-1 pt-3 border-t border-white/10" href="https://github.com/ajlaanayan-crypto/digital-wonderland" target="_blank" rel="noopener">
+                    Repository <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                </a>
+            </div>
+
+            <!-- Minor 10: Kanpuriya Travel -->
+            <div class="glass-panel p-5 rounded-2xl flex flex-col justify-between minor-card border border-white/10" data-category="minor web">
+                <div>
+                    <div class="flex items-center gap-2 text-primary mb-3">
+                        <span class="material-symbols-outlined text-2xl">travel_explore</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Travel Prototype</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-on-surface mb-1.5">Kanpuriya Travel</h4>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-4">
+                        Desi luxury travel booking platform and deals prototype showcasing Indian destinations with Firebase integration.
+                    </p>
+                    <div class="flex flex-wrap gap-1 mb-4">
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">HTML/CSS</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Firebase</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">JavaScript</span>
+                    </div>
+                </div>
+                <a class="text-xs font-semibold text-primary hover:underline flex items-center gap-1 pt-3 border-t border-white/10" href="https://github.com/ajlaanayan-crypto/kanpuriya-travel" target="_blank" rel="noopener">
+                    Repository <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                </a>
+            </div>
+
+            <!-- Minor 11: Artisanal Hearth Café -->
+            <div class="glass-panel p-5 rounded-2xl flex flex-col justify-between minor-card border border-white/10" data-category="minor web">
+                <div>
+                    <div class="flex items-center gap-2 text-primary mb-3">
+                        <span class="material-symbols-outlined text-2xl">local_cafe</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Design UI</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-on-surface mb-1.5">Artisanal Hearth</h4>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-4">
+                        Handcrafted artisanal café dining website with modern editorial typography, parallax sections, and menu cards.
+                    </p>
+                    <div class="flex flex-wrap gap-1 mb-4">
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Modern CSS</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">HTML5</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Responsive</span>
+                    </div>
+                </div>
+                <a class="text-xs font-semibold text-primary hover:underline flex items-center gap-1 pt-3 border-t border-white/10" href="https://github.com/ajlaanayan-crypto/artisanal-hearth-cafe" target="_blank" rel="noopener">
+                    Repository <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                </a>
+            </div>
+
+            <!-- Minor 12: Flask SQLite CRUD -->
+            <div class="glass-panel p-5 rounded-2xl flex flex-col justify-between minor-card border border-white/10" data-category="minor web">
+                <div>
+                    <div class="flex items-center gap-2 text-primary mb-3">
+                        <span class="material-symbols-outlined text-2xl">dataset</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Backend Web</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-on-surface mb-1.5">Flask SQLite CRUD</h4>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-4">
+                        Lightweight full-stack CRUD application implementing secure database records and session management.
+                    </p>
+                    <div class="flex flex-wrap gap-1 mb-4">
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Python</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Flask</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">SQLite</span>
+                    </div>
+                </div>
+                <a class="text-xs font-semibold text-primary hover:underline flex items-center gap-1 pt-3 border-t border-white/10" href="https://github.com/ajlaanayan-crypto/flask-sqlite-crud" target="_blank" rel="noopener">
+                    Repository <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                </a>
+            </div>
+
+            <!-- Minor 13: C++ Fundamentals & STL -->
+            <div class="glass-panel p-5 rounded-2xl flex flex-col justify-between minor-card border border-white/10" data-category="minor">
+                <div>
+                    <div class="flex items-center gap-2 text-primary mb-3">
+                        <span class="material-symbols-outlined text-2xl">memory</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Core Computer Science</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-on-surface mb-1.5">C++ Fundamentals</h4>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-4">
+                        Core C++17 memory management, STL containers, pointer arithmetic, and algorithmic problem-solving routines.
+                    </p>
+                    <div class="flex flex-wrap gap-1 mb-4">
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">C++17</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">STL</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Algorithms</span>
+                    </div>
+                </div>
+                <a class="text-xs font-semibold text-primary hover:underline flex items-center gap-1 pt-3 border-t border-white/10" href="https://github.com/ajlaanayan-crypto/cpp-fundamentals" target="_blank" rel="noopener">
+                    Repository <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                </a>
+            </div>
+
+            <!-- Minor 14: Data Science & Analytics -->
+            <div class="glass-panel p-5 rounded-2xl flex flex-col justify-between minor-card border border-white/10" data-category="minor ai">
+                <div>
+                    <div class="flex items-center gap-2 text-primary mb-3">
+                        <span class="material-symbols-outlined text-2xl">analytics</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Data Science</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-on-surface mb-1.5">Data Analytics Labs</h4>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-4">
+                        Exploratory data analysis (EDA) and predictive modeling notebooks examining Airbnb pricing distributions and KPIs.
+                    </p>
+                    <div class="flex flex-wrap gap-1 mb-4">
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Python</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Pandas</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Jupyter</span>
+                    </div>
+                </div>
+                <a class="text-xs font-semibold text-primary hover:underline flex items-center gap-1 pt-3 border-t border-white/10" href="https://github.com/ajlaanayan-crypto/data-science-analytics" target="_blank" rel="noopener">
+                    Repository <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                </a>
+            </div>
+
+            <!-- Minor 15: Chrome Extension Practice -->
+            <div class="glass-panel p-5 rounded-2xl flex flex-col justify-between minor-card border border-white/10" data-category="minor">
+                <div>
+                    <div class="flex items-center gap-2 text-primary mb-3">
+                        <span class="material-symbols-outlined text-2xl">extension</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Browser Tech</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-on-surface mb-1.5">Chrome Sidepanel Ext</h4>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-4">
+                        Feature-rich Chrome Manifest V3 extension with custom sidepanel shortcuts, background workers, and dark mode.
+                    </p>
+                    <div class="flex flex-wrap gap-1 mb-4">
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Manifest V3</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Side Panel</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">JavaScript</span>
+                    </div>
+                </div>
+                <a class="text-xs font-semibold text-primary hover:underline flex items-center gap-1 pt-3 border-t border-white/10" href="https://github.com/ajlaanayan-crypto/chrome-extension-practice" target="_blank" rel="noopener">
+                    Repository <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                </a>
+            </div>
+
+            <!-- Minor 16: Nexus Multiplayer -->
+            <div class="glass-panel p-5 rounded-2xl flex flex-col justify-between minor-card border border-white/10" data-category="minor web">
+                <div>
+                    <div class="flex items-center gap-2 text-primary mb-3">
+                        <span class="material-symbols-outlined text-2xl">group_work</span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Real-Time Web</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-on-surface mb-1.5">Nexus Multiplayer</h4>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-4">
+                        Real-time multiplayer interactive 3D gaming lobby and synchronization engine powered by WebSockets.
+                    </p>
+                    <div class="flex flex-wrap gap-1 mb-4">
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">WebSockets</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">Node.js</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-white/5 border border-white/10 text-on-surface">3D Canvas</span>
+                    </div>
+                </div>
+                <a class="text-xs font-semibold text-primary hover:underline flex items-center gap-1 pt-3 border-t border-white/10" href="https://github.com/ajlaanayan-crypto/nexus-multiplayer" target="_blank" rel="noopener">
+                    Repository <span class="material-symbols-outlined text-xs">arrow_outward</span>
+                </a>
+            </div>
+
         </div>
     </section>
 
     <!-- Footer -->
     <footer class="w-full border-t border-white/10 bg-surface-container-low/40 dark:bg-surface-container-highest/10 backdrop-blur-lg mt-auto">
         <div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-12 gap-gutter max-w-container-max mx-auto">
-            <p class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-on-surface-variant text-center md:text-left">
-                © 2026 Mohammad Ayan. Designed for clarity.
+            <p class="text-xs uppercase tracking-[0.2em] text-on-surface-variant text-center md:text-left font-medium">
+                © 2026 Mohammad Ayan. Architected for performance &amp; scale.
             </p>
-            <div class="flex flex-wrap justify-center gap-8 font-label-sm text-label-sm uppercase tracking-[0.2em]">
-                <a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-70 transition-opacity" href="https://github.com/ajlaanayan-crypto" target="_blank" rel="noopener">GitHub</a>
-                <a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-70 transition-opacity" href="https://www.linkedin.com/in/mohammad-ayan-207643340" target="_blank" rel="noopener">LinkedIn</a>
-                <a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-70 transition-opacity" href="mailto:ajlaan.ayan@gmail.com">Email</a>
+            <div class="flex flex-wrap justify-center gap-8 text-xs uppercase tracking-[0.2em] font-semibold">
+                <a class="text-on-surface-variant hover:text-primary transition-colors" href="https://github.com/ajlaanayan-crypto" target="_blank" rel="noopener">GitHub</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors" href="https://www.linkedin.com/in/mohammad-ayan-207643340" target="_blank" rel="noopener">LinkedIn</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors" href="mailto:ajlaan.ayan@gmail.com">Email</a>
             </div>
         </div>
     </footer>

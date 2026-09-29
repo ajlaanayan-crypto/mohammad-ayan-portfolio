@@ -103,11 +103,15 @@
     <!-- TopNavBar: iPad Floating Navigation & Tab Bar -->
     <nav class="ipad-navbar fixed top-6 left-1/2 -translate-x-1/2 w-[calc(100%-32px)] max-w-container-max flex justify-between items-center z-50">
         <!-- Brand Logo -->
-        <a class="font-display-xl text-xl md:text-2xl font-bold tracking-tight text-on-surface dark:text-white px-2 hover:opacity-80 active:scale-95 transition-all" href="index.html">AYAN</a>
+        <a class="text-xl md:text-2xl font-extrabold tracking-tight text-on-surface dark:text-white px-2 hover:opacity-80 active:scale-95 transition-all flex items-center gap-2" href="index.html">
+            <span class="w-8 h-8 rounded-full bg-primary/20 text-primary flex items-center justify-center text-sm font-bold border border-primary/30">A</span>
+            AYAN
+        </a>
         
         <!-- Centered iPad Tab Bar -->
         <div class="tab-bar-ipad hidden md:flex">
             <a class="ipad-tab" href="index.html">Work</a>
+            <a class="ipad-tab" href="index.html#minor-projects">Minor Projects</a>
             <a class="ipad-tab" href="skills.html">Skills</a>
             <a class="ipad-tab active" href="about.html">About</a>
             <a class="ipad-tab" href="contact.html">Contact</a>
@@ -120,8 +124,11 @@
                 <span class="material-symbols-outlined theme-toggle-icon text-[19px]">dark_mode</span>
             </button>
             
-            <!-- Hire Me Pill -->
-            <a class="ipad-hire-btn hidden md:inline-flex" href="contact.html">Hire Me</a>
+            <!-- GitHub Link Pill -->
+            <a class="ipad-hire-btn hidden md:inline-flex items-center gap-1.5" href="https://github.com/ajlaanayan-crypto" target="_blank" rel="noopener">
+                <span class="material-symbols-outlined text-[16px]">code</span>
+                GitHub
+            </a>
             
             <!-- Mobile Menu Toggle Button -->
             <button class="mobile-menu-btn md:hidden ipad-icon-btn" aria-label="Open Navigation Menu">
@@ -135,19 +142,24 @@
         <div class="mobile-menu-panel w-72 h-full bg-white dark:bg-surface-dim/95 backdrop-blur-xl border-l border-white/10 p-6 flex flex-col justify-between transform translate-y-4 scale-95 transition-all duration-300">
             <div>
                 <div class="flex justify-between items-center mb-10">
-                    <span class="font-display-xl text-2xl font-bold tracking-tight text-on-surface dark:text-inverse-on-surface">AYAN</span>
+                    <span class="text-2xl font-bold tracking-tight text-on-surface dark:text-white">AYAN</span>
                     <button class="mobile-menu-close ipad-icon-btn" aria-label="Close Navigation Menu">
                         <span class="material-symbols-outlined text-xl">close</span>
                     </button>
                 </div>
                 <nav class="flex flex-col gap-2">
                     <a class="mobile-menu-link ipad-tab justify-start px-4" href="index.html">Work</a>
+                    <a class="mobile-menu-link ipad-tab justify-start px-4" href="index.html#minor-projects">Minor Projects</a>
                     <a class="mobile-menu-link ipad-tab justify-start px-4" href="skills.html">Skills</a>
                     <a class="mobile-menu-link ipad-tab active justify-start px-4" href="about.html">About</a>
                     <a class="mobile-menu-link ipad-tab justify-start px-4" href="contact.html">Contact</a>
                 </nav>
             </div>
             <div class="flex flex-col gap-3">
+                <a class="w-full py-2.5 rounded-full border border-black/10 dark:border-white/10 bg-black/5 dark:bg-white/10 flex items-center justify-center gap-2 text-on-surface dark:text-white" href="https://github.com/ajlaanayan-crypto" target="_blank" rel="noopener">
+                    <span class="material-symbols-outlined text-[19px]">code</span>
+                    <span class="font-label-sm text-xs font-semibold uppercase tracking-wider">GitHub Profile</span>
+                </a>
                 <button class="theme-toggle-btn w-full py-2.5 rounded-full border border-black/10 dark:border-white/10 bg-black/5 dark:bg-white/10 flex items-center justify-center gap-2 text-on-surface dark:text-white hover:opacity-90 active:scale-98 transition-all">
                     <span class="material-symbols-outlined theme-toggle-icon text-[19px]">dark_mode</span>
                     <span class="font-label-sm text-xs font-semibold uppercase tracking-wider">Theme</span>
