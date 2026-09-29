@@ -146,6 +146,215 @@ body {
   box-shadow: 0 1px 0 var(--color-primary);
 }
 
+/* ==========================================
+   iPad Floating Tab Bar & Navigation System
+   ========================================== */
+
+/* Outer iPad Floating Navigation Bar */
+.ipad-navbar {
+  height: 52px;
+  padding: 4px 12px 4px 16px;
+  border-radius: 1000px;
+  isolation: isolate;
+  background: linear-gradient(0deg, rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.75)), 
+              linear-gradient(0deg, rgba(248, 248, 248, 0.5), rgba(248, 248, 248, 0.5));
+  backdrop-filter: blur(30px) saturate(190%);
+  -webkit-backdrop-filter: blur(30px) saturate(190%);
+  box-shadow: 1.25px 0px 0px -0.75px #D0D0D0, 
+              -1.25px 0px 0px -0.75px #D0D0D0, 
+              0px 0px 0px 0.5px #E8E8E8, 
+              0px 8px 24px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dark .ipad-navbar {
+  background: rgba(28, 28, 32, 0.75);
+  box-shadow: 0px 0px 0px 0.5px rgba(255, 255, 255, 0.14), 
+              0px 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Tab Bar - iPad Container */
+.tab-bar-ipad {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  gap: 2px;
+  isolation: isolate;
+  position: relative;
+  height: 44px;
+  border-radius: 1000px;
+  background: linear-gradient(0deg, rgba(248, 248, 248, 0.2), rgba(248, 248, 248, 0.2)), 
+              linear-gradient(0deg, rgba(68, 68, 68, 0.06), rgba(68, 68, 68, 0.06)), 
+              linear-gradient(0deg, rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.25)), 
+              rgba(0, 0, 0, 0.03);
+  background-blend-mode: luminosity, plus-lighter, normal, normal;
+  box-shadow: 1.25px 0px 0px -0.75px #D0D0D0, 
+              -1.25px 0px 0px -0.75px #D0D0D0, 
+              0px 0px 0px 0.5px #E8E8E8, 
+              0px 8px 15px rgba(0, 0, 0, 0.02);
+  backdrop-filter: blur(25px) saturate(180%);
+  -webkit-backdrop-filter: blur(25px) saturate(180%);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dark .tab-bar-ipad {
+  background: rgba(0, 0, 0, 0.3);
+  box-shadow: 0px 0px 0px 0.5px rgba(255, 255, 255, 0.1),
+              0px 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Tab Item */
+.ipad-tab {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 18px;
+  gap: 10px;
+  height: 36px;
+  border-radius: 100px;
+  font-family: 'SF Pro', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 510;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: -0.23px;
+  color: #1A1A1A;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.2s cubic-bezier(0.16, 1, 0.3, 1), 
+              background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), 
+              box-shadow 0.2s ease,
+              transform 0.15s ease;
+  user-select: none;
+  -webkit-user-select: none;
+  white-space: nowrap;
+}
+
+.ipad-tab:hover {
+  background: rgba(0, 0, 0, 0.04);
+  color: #000000;
+}
+
+.ipad-tab:active {
+  transform: scale(0.96);
+}
+
+.dark .ipad-tab {
+  color: rgba(243, 240, 242, 0.75);
+}
+
+.dark .ipad-tab:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+/* Selection (Active Tab) */
+.ipad-tab.active,
+.ipad-tab[aria-current="page"] {
+  background: #EDEDED;
+  color: #0088FF;
+  font-weight: 700;
+  box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.08), 
+              0px 0px 0px 0.5px rgba(0, 0, 0, 0.04);
+}
+
+.ipad-tab.active:hover,
+.ipad-tab[aria-current="page"]:hover {
+  background: #E5E5E5;
+  color: #0077E6;
+}
+
+.dark .ipad-tab.active,
+.dark .ipad-tab[aria-current="page"] {
+  background: rgba(255, 255, 255, 0.16);
+  color: #389FFF;
+  font-weight: 700;
+  box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.3), 
+              0px 0px 0px 0.5px rgba(255, 255, 255, 0.12);
+}
+
+.dark .ipad-tab.active:hover,
+.dark .ipad-tab[aria-current="page"]:hover {
+  background: rgba(255, 255, 255, 0.22);
+  color: #60AFFF;
+}
+
+/* Matching Action Buttons */
+.ipad-action-btn {
+  height: 36px;
+  border-radius: 100px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'SF Pro', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ipad-hire-btn {
+  height: 36px;
+  padding: 0 18px;
+  border-radius: 100px;
+  background: #0088FF;
+  color: #ffffff;
+  font-family: 'SF Pro', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 2px 6px rgba(0, 136, 255, 0.25);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ipad-hire-btn:hover {
+  background: #0077E6;
+  box-shadow: 0px 4px 10px rgba(0, 136, 255, 0.35);
+  transform: translateY(-1px);
+}
+
+.ipad-hire-btn:active {
+  transform: scale(0.96);
+}
+
+.ipad-icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.04);
+  color: #1A1A1A;
+  border: 0.5px solid rgba(0, 0, 0, 0.06);
+  transition: all 0.2s ease;
+}
+
+.ipad-icon-btn:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.ipad-icon-btn:active {
+  transform: scale(0.94);
+}
+
+.dark .ipad-icon-btn {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  border: 0.5px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark .ipad-icon-btn:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
 /* Hover scales */
 .interactive-hover {
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, background-color 0.3s ease;

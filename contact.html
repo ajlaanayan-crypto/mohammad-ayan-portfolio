@@ -100,24 +100,32 @@
     <script src="main.js" defer></script>
 </head>
 <body class="antialiased selection:bg-primary-container selection:text-on-primary-container organic-bg">
-    <!-- TopNavBar -->
-    <nav class="fixed top-6 left-1/2 -translate-x-1/2 w-[calc(100%-40px)] max-w-container-max rounded-full border border-white/20 bg-surface/40 dark:bg-surface-dim/40 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.04)] flex justify-between items-center px-8 py-3 z-50 transition-all duration-300">
-        <a class="font-display-xl text-headline-md tracking-tighter text-on-surface dark:text-inverse-on-surface scale-95 active:scale-90 transition-transform" href="index.html">AYAN</a>
-        <div class="hidden md:flex gap-8 items-center">
-            <a class="font-body-md text-body-md tracking-wide text-on-surface-variant hover:text-on-surface transition-colors" href="index.html">Work</a>
-            <a class="font-body-md text-body-md tracking-wide text-on-surface-variant hover:text-on-surface transition-colors" href="skills.html">Skills</a>
-            <a class="font-body-md text-body-md tracking-wide text-on-surface-variant hover:text-on-surface transition-colors" href="about.html">About</a>
-            <a class="font-body-md text-body-md tracking-wide text-primary dark:text-primary font-semibold border-b-2 border-primary pb-1 hover:opacity-80 transition-opacity" href="contact.html">Contact</a>
+    <!-- TopNavBar: iPad Floating Navigation & Tab Bar -->
+    <nav class="ipad-navbar fixed top-6 left-1/2 -translate-x-1/2 w-[calc(100%-32px)] max-w-container-max flex justify-between items-center z-50">
+        <!-- Brand Logo -->
+        <a class="font-display-xl text-xl md:text-2xl font-bold tracking-tight text-on-surface dark:text-white px-2 hover:opacity-80 active:scale-95 transition-all" href="index.html">AYAN</a>
+        
+        <!-- Centered iPad Tab Bar -->
+        <div class="tab-bar-ipad hidden md:flex">
+            <a class="ipad-tab" href="index.html">Work</a>
+            <a class="ipad-tab" href="skills.html">Skills</a>
+            <a class="ipad-tab" href="about.html">About</a>
+            <a class="ipad-tab active" href="contact.html">Contact</a>
         </div>
-        <div class="flex items-center gap-4">
+        
+        <!-- Actions: Theme Toggle & Hire Me -->
+        <div class="flex items-center gap-2.5">
             <!-- Theme Toggle Button -->
-            <button class="theme-toggle-btn w-10 h-10 rounded-full border border-white/20 bg-white/10 dark:bg-black/10 flex items-center justify-center text-on-surface dark:text-inverse-on-surface hover:bg-white/20 dark:hover:bg-white/5 active:scale-90 transition-transform" aria-label="Toggle Dark Mode">
-                <span class="material-symbols-outlined theme-toggle-icon text-xl">dark_mode</span>
+            <button class="theme-toggle-btn ipad-icon-btn" aria-label="Toggle Dark Mode">
+                <span class="material-symbols-outlined theme-toggle-icon text-[19px]">dark_mode</span>
             </button>
-            <a class="hidden md:block bg-primary text-on-primary px-6 py-2 rounded-full font-label-sm text-label-sm tracking-wide hover:bg-primary-container hover:text-on-primary-container transition-colors scale-95 active:scale-90" href="contact.html">Hire Me</a>
+            
+            <!-- Hire Me Pill -->
+            <a class="ipad-hire-btn hidden md:inline-flex" href="contact.html">Hire Me</a>
+            
             <!-- Mobile Menu Toggle Button -->
-            <button class="mobile-menu-btn md:hidden w-10 h-10 rounded-full border border-white/20 bg-white/10 dark:bg-black/10 flex items-center justify-center text-on-surface dark:text-inverse-on-surface hover:bg-white/20 active:scale-90 transition-transform" aria-label="Open Navigation Menu">
-                <span class="material-symbols-outlined text-xl">menu</span>
+            <button class="mobile-menu-btn md:hidden ipad-icon-btn" aria-label="Open Navigation Menu">
+                <span class="material-symbols-outlined text-[20px]">menu</span>
             </button>
         </div>
     </nav>
@@ -126,25 +134,25 @@
     <div class="mobile-menu-overlay fixed inset-0 z-50 bg-black/60 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300 flex justify-end">
         <div class="mobile-menu-panel w-72 h-full bg-white dark:bg-surface-dim/95 backdrop-blur-xl border-l border-white/10 p-6 flex flex-col justify-between transform translate-y-4 scale-95 transition-all duration-300">
             <div>
-                <div class="flex justify-between items-center mb-12">
-                    <span class="font-display-xl text-headline-md tracking-tighter text-on-surface dark:text-inverse-on-surface">MENU</span>
-                    <button class="mobile-menu-close w-10 h-10 rounded-full border border-white/10 bg-white/5 flex items-center justify-center text-on-surface-variant hover:bg-white/10 transition-colors">
+                <div class="flex justify-between items-center mb-10">
+                    <span class="font-display-xl text-2xl font-bold tracking-tight text-on-surface dark:text-inverse-on-surface">AYAN</span>
+                    <button class="mobile-menu-close ipad-icon-btn" aria-label="Close Navigation Menu">
                         <span class="material-symbols-outlined text-xl">close</span>
                     </button>
                 </div>
-                <nav class="flex flex-col gap-6">
-                    <a class="mobile-menu-link font-body-md text-xl tracking-wide text-on-surface-variant hover:text-on-surface transition-colors" href="index.html">Work</a>
-                    <a class="mobile-menu-link font-body-md text-xl tracking-wide text-on-surface-variant hover:text-on-surface transition-colors" href="skills.html">Skills</a>
-                    <a class="mobile-menu-link font-body-md text-xl tracking-wide text-on-surface-variant hover:text-on-surface transition-colors" href="about.html">About</a>
-                    <a class="mobile-menu-link font-body-md text-xl tracking-wide text-on-surface-variant hover:text-on-surface transition-colors" href="contact.html">Contact</a>
+                <nav class="flex flex-col gap-2">
+                    <a class="mobile-menu-link ipad-tab justify-start px-4" href="index.html">Work</a>
+                    <a class="mobile-menu-link ipad-tab justify-start px-4" href="skills.html">Skills</a>
+                    <a class="mobile-menu-link ipad-tab justify-start px-4" href="about.html">About</a>
+                    <a class="mobile-menu-link ipad-tab active justify-start px-4" href="contact.html">Contact</a>
                 </nav>
             </div>
-            <div class="flex flex-col gap-4">
-                <button class="theme-toggle-btn w-full py-3 rounded-full border border-white/20 bg-white/10 dark:bg-black/10 flex items-center justify-center gap-2 text-on-surface dark:text-inverse-on-surface hover:bg-white/20 hover:scale-[1.02] active:scale-98 transition-all">
-                    <span class="material-symbols-outlined theme-toggle-icon">dark_mode</span>
-                    <span class="font-label-sm text-sm uppercase tracking-widest">Theme</span>
+            <div class="flex flex-col gap-3">
+                <button class="theme-toggle-btn w-full py-2.5 rounded-full border border-black/10 dark:border-white/10 bg-black/5 dark:bg-white/10 flex items-center justify-center gap-2 text-on-surface dark:text-white hover:opacity-90 active:scale-98 transition-all">
+                    <span class="material-symbols-outlined theme-toggle-icon text-[19px]">dark_mode</span>
+                    <span class="font-label-sm text-xs font-semibold uppercase tracking-wider">Theme</span>
                 </button>
-                <a class="w-full text-center py-3 bg-primary text-on-primary rounded-full font-label-sm text-sm uppercase tracking-widest hover:opacity-90 transition-opacity" href="contact.html">Hire Me</a>
+                <a class="ipad-hire-btn w-full text-center py-2.5 h-auto text-sm" href="contact.html">Hire Me</a>
             </div>
         </div>
     </div>
